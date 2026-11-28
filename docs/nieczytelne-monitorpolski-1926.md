@@ -40,6 +40,10 @@ Tylko wpisy, w których druk jest wyblakły, nieostry albo uszkodzony. Każdy ma
 
 - **Ruchaj Wincenty**, str. 4, L. dz. 122/III/Pob. – Pierwsza cyfra liczby dziennika zamazana w druku (odczyt: 122/III/Pob.). [skan](https://monitorpolski.gov.pl/M1926042000000.pdf#page=4)
 
+## Nr 48 (1926-03-01) – 1
+
+- **Kuliszuk Roman**, str. 6, L. dz. 11735/25. – Druk uszkodzony: brak końca nazwiska rodowego żony („z Korni...”) oraz części słowa „świadczyć”. [skan](https://monitorpolski.gov.pl/M1926048000000.pdf#page=6)
+
 ## Nr 93 (1926-04-23) – 1
 
 - **Zgódka Michał**, str. 5, L. dz. brak – Drugi znak dnia urodzenia zatarty w druku ("2?.9 1879") [skan](https://monitorpolski.gov.pl/M1926093000000.pdf#page=5)
