@@ -36,7 +36,7 @@ Zestawienie wydań dzienników wojewódzkich i Monitora Polskiego z lat 1925–1
 | Dziennik Urzędowy Województwa Łódzkiego | 1925 | 22 | 84 | 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 15, 17, 20, 21, 22, 23, 25, 29, 30, 32, 35, 37, 38, 40, 43, 47, 48 |
 | Dziennik Urzędowy Województwa Łódzkiego | 1926 | 45 | 349 | 5, 7, 8, 18, 40, 42, 51 |
 | Monitor Polski | 1925 | 170 | 2925 | nie dotyczy (dziennik wychodził codziennie, ok. 300 numerów rocznie, przejrzano tylko wskazane numery) |
-| Monitor Polski | 1926 | 56 | 982 | nie dotyczy (dziennik wychodził codziennie, ok. 300 numerów rocznie, przejrzano tylko wskazane numery) |
+| Monitor Polski | 1926 | 65 | 1149 | nie dotyczy (dziennik wychodził codziennie, ok. 300 numerów rocznie, przejrzano tylko wskazane numery) |
 
 ## Szczegóły według źródeł
 
@@ -603,8 +603,17 @@ Dostarczono tylko nr 8 z 25 X 1924 ([skan](https://jbc.bj.uj.edu.pl/Content/1132
 | 58 | 1926-03-12 | ✅ opracowane | 1 | [skan](https://monitorpolski.gov.pl/M1926058000000.pdf) |
 | 60 | 1926-03-15 | ✅ opracowane | 10 | [skan](https://monitorpolski.gov.pl/M1926060000000.pdf) |
 | 63 | 1926-03-18 | ✅ opracowane | 8 | [skan](https://monitorpolski.gov.pl/M1926063000000.pdf) |
+| 64 | 1926-03-19 | ✅ opracowane | 13 | [skan](https://monitorpolski.gov.pl/M1926064000000.pdf) |
 | 65 | 1926-03-20 | ☑ opracowane, brak edyktów | 0 | [skan](https://monitorpolski.gov.pl/M1926065000000.pdf) |
+| 67 | 1926-03-23 | ✅ opracowane | 35 | [skan](https://monitorpolski.gov.pl/M1926067000000.pdf) |
+| 68 | 1926-03-24 | ✅ opracowane | 1 | [skan](https://monitorpolski.gov.pl/M1926068000000.pdf) |
+| 70 | 1926-03-26 | ✅ opracowane | 34 | [skan](https://monitorpolski.gov.pl/M1926070000000.pdf) |
+| 72 | 1926-03-29 | ✅ opracowane | 30 | [skan](https://monitorpolski.gov.pl/M1926072000000.pdf) |
 | 74 | 1926-03-31 | ✅ opracowane | 21 | [skan](https://monitorpolski.gov.pl/M1926074000000.pdf) |
+| 75 | 1926-04-01 | ✅ opracowane | 19 | [skan](https://monitorpolski.gov.pl/M1926075000000.pdf) |
+| 76 | 1926-04-02 | ✅ opracowane | 13 | [skan](https://monitorpolski.gov.pl/M1926076000000.pdf) |
+| 78 | 1926-04-06 | ✅ opracowane | 14 | [skan](https://monitorpolski.gov.pl/M1926078000000.pdf) |
+| 79 | 1926-04-07 | ✅ opracowane | 8 | [skan](https://monitorpolski.gov.pl/M1926079000000.pdf) |
 | 93 | 1926-04-23 | ✅ opracowane | 26 | [skan](https://monitorpolski.gov.pl/M1926093000000.pdf) |
 | 117 | 1926-05-26 | ✅ opracowane | 14 | [skan](https://monitorpolski.gov.pl/M1926117000000.pdf) |
 | 126 | 1926-06-07 | ✅ opracowane | 10 | [skan](https://monitorpolski.gov.pl/M1926126000000.pdf) |
