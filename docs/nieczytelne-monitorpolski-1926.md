@@ -56,6 +56,22 @@ Tylko wpisy, w których druk jest wyblakły, nieostry albo uszkodzony. Każdy ma
 
 - **Pańczak Ignacy**, str. 4, L. dz. 9072/26. – Trzecia cyfra roku urodzenia zatarta w druku (odczyt: „18?0”, prawdopodobnie 1890). [skan](https://monitorpolski.gov.pl/M1926096000000.pdf#page=4)
 
+## Nr 118 (1926-05-27) – 1
+
+- **Skitał Michał**, str. 5, L. dz. brak – Dzień urodzenia słabo odbity (odczyt: 23, możliwe 28). [skan](https://monitorpolski.gov.pl/M1926118000000.pdf#page=5)
+
+## Nr 119 (1926-05-28) – 1
+
+- **Semeniuk Michał**, str. 4, L. dz. 22227/25 – Dzień i miesiąc urodzenia słabo odbite (odczyt: 3.9). [skan](https://monitorpolski.gov.pl/M1926119000000.pdf#page=4)
+
+## Nr 121 (1926-05-31) – 1
+
+- **Myrdek Jakób**, str. 5, L. dz. 7198/26/III – Rok urodzenia słabo odbity (odczyt: 1898). [skan](https://monitorpolski.gov.pl/M1926121000000.pdf#page=5)
+
+## Nr 124 (1926-06-04) – 1
+
+- **Gawrysiak Roman**, str. 4, L. dz. 10330/sup. 26 – Rok wstąpienia do wojska słabo odbity (odczyt: 1918). [skan](https://monitorpolski.gov.pl/M1926124000000.pdf#page=4)
+
 ## Nr 126 (1926-06-07) – 1
 
 - **Budryk Paweł**, str. 6, L. dz. 3425/26. III. Inw. – Ostatnia cyfra roku urodzenia zniekształcona w druku (1889 lub 1880) [skan](https://monitorpolski.gov.pl/M1926126000000.pdf#page=6)
