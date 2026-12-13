@@ -36,7 +36,7 @@ Zestawienie wydań dzienników wojewódzkich i Monitora Polskiego z lat 1925–1
 | Dziennik Urzędowy Województwa Łódzkiego | 1925 | 22 | 84 | 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 15, 17, 20, 21, 22, 23, 25, 29, 30, 32, 35, 37, 38, 40, 43, 47, 48 |
 | Dziennik Urzędowy Województwa Łódzkiego | 1926 | 45 | 349 | 5, 7, 8, 18, 40, 42, 51 |
 | Monitor Polski | 1925 | 170 | 2925 | nie dotyczy (dziennik wychodził codziennie, ok. 300 numerów rocznie, przejrzano tylko wskazane numery) |
-| Monitor Polski | 1926 | 74 | 1335 | nie dotyczy (dziennik wychodził codziennie, ok. 300 numerów rocznie, przejrzano tylko wskazane numery) |
+| Monitor Polski | 1926 | 80 | 1448 | nie dotyczy (dziennik wychodził codziennie, ok. 300 numerów rocznie, przejrzano tylko wskazane numery) |
 
 ## Szczegóły według źródeł
 
@@ -624,6 +624,12 @@ Dostarczono tylko nr 8 z 25 X 1924 ([skan](https://jbc.bj.uj.edu.pl/Content/1132
 | 96 | 1926-04-27 | ✅ opracowane | 19 | [skan](https://monitorpolski.gov.pl/M1926096000000.pdf) |
 | 98 | 1926-04-29 | ✅ opracowane | 86 | [skan](https://monitorpolski.gov.pl/M1926098000000.pdf) |
 | 99 | 1926-04-30 | ✅ opracowane | 16 | [skan](https://monitorpolski.gov.pl/M1926099000000.pdf) |
+| 102 | 1926-05-05 | ✅ opracowane | 30 | [skan](https://monitorpolski.gov.pl/M1926102000000.pdf) |
+| 104 | 1926-05-07 | ✅ opracowane | 24 | [skan](https://monitorpolski.gov.pl/M1926104000000.pdf) |
+| 106 | 1926-05-10 | ✅ opracowane | 26 | [skan](https://monitorpolski.gov.pl/M1926106000000.pdf) |
+| 108 | 1926-05-12 | ✅ opracowane | 27 | [skan](https://monitorpolski.gov.pl/M1926108000000.pdf) |
+| 111 | 1926-05-18 | ✅ opracowane | 4 | [skan](https://monitorpolski.gov.pl/M1926111000000.pdf) |
+| 113 | 1926-05-20 | ✅ opracowane | 2 | [skan](https://monitorpolski.gov.pl/M1926113000000.pdf) |
 | 117 | 1926-05-26 | ✅ opracowane | 14 | [skan](https://monitorpolski.gov.pl/M1926117000000.pdf) |
 | 126 | 1926-06-07 | ✅ opracowane | 10 | [skan](https://monitorpolski.gov.pl/M1926126000000.pdf) |
 | 141 | 1926-06-24 | ✅ opracowane | 7 | [skan](https://monitorpolski.gov.pl/M1926141000000.pdf) |
