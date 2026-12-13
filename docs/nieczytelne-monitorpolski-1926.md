@@ -44,9 +44,17 @@ Tylko wpisy, w których druk jest wyblakły, nieostry albo uszkodzony. Każdy ma
 
 - **Kuliszuk Roman**, str. 6, L. dz. 11735/25. – Druk uszkodzony: brak końca nazwiska rodowego żony („z Korni...”) oraz części słowa „świadczyć”. [skan](https://monitorpolski.gov.pl/M1926048000000.pdf#page=6)
 
+## Nr 85 (1926-04-14) – 1
+
+- **Jukisz Mikołaj**, str. 5, L. dz. brak – Ostatnia cyfra roku urodzenia nie odbiła się w druku (w druku „188-”). [skan](https://monitorpolski.gov.pl/M1926085000000.pdf#page=5)
+
 ## Nr 93 (1926-04-23) – 1
 
 - **Zgódka Michał**, str. 5, L. dz. brak – Drugi znak dnia urodzenia zatarty w druku ("2?.9 1879") [skan](https://monitorpolski.gov.pl/M1926093000000.pdf#page=5)
+
+## Nr 96 (1926-04-27) – 1
+
+- **Pańczak Ignacy**, str. 4, L. dz. 9072/26. – Trzecia cyfra roku urodzenia zatarta w druku (odczyt: „18?0”, prawdopodobnie 1890). [skan](https://monitorpolski.gov.pl/M1926096000000.pdf#page=4)
 
 ## Nr 126 (1926-06-07) – 1
 
